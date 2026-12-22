@@ -8,13 +8,12 @@
 
 ## Структура
 
-- `analysis.ipynb` - ноутбук с анализом (Части 1-6)
-- `gpu/README.md` - трек А (CPU: Polars/DuckDB vs Pandas), команды запуска, замеры
+- `bigdata_lab2.ipynb` - ноутбук с анализом
 - `requirements.txt` - зависимости
 
 ## Как запустить
 
-1. Открыть `analysis.ipynb` в Google Colab или Jupyter.
+1. Открыть `bigdata_lab2.ipynb` в Google Colab или Jupyter.
 2. Выполнить ячейки сверху вниз. Данные скачиваются автоматически через `kagglehub`.
 3. Первая ячейка установит зависимости.
 

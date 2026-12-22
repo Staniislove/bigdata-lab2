@@ -1,0 +1,15 @@
+pandas
+numpy
+pyarrow
+matplotlib
+seaborn
+dask[dataframe]
+distributed
+pyspark
+kagglehub
+great_expectations
+memory_profiler
+psutil
+polars
+duckdb
+tabulate
